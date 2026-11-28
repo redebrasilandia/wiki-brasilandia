@@ -6,12 +6,12 @@ O **Top 1 Doador** é o jogador que mais apoiou o servidor. Como agradecimento, 
 
 ## 🎁 Recompensas
 
-| Recompensa                      | O que é                                                    |
-| ------------------------------- | ---------------------------------------------------------- |
-| 🏷️ **TAG \[Barão]**            | Tag exclusiva do Barão no servidor                         |
-| 🎒 **Kit Barão**                | Kit exclusivo do Barão                                     |
-| ☕ **Caneca personalizada**     | Caneca física com a logo do servidor                       |
-| 🎨 **Item personalizado**       | Item único, só de colecionador (veja as regras mais abaixo) |
+| Recompensa                 | O que é                                                     |
+| -------------------------- | ----------------------------------------------------------- |
+| 🏷️ **TAG \[Barão]**       | Tag exclusiva do Barão no servidor                          |
+| 🎒 **Kit Barão**           | Kit exclusivo do Barão                                      |
+| ☕ **Caneca personalizada** | Caneca física com a logo do servidor                        |
+| 🎨 **Item personalizado**  | Item único, só de colecionador (veja as regras mais abaixo) |
 
 {% hint style="warning" %}
 ☕ A **caneca é só para o Top 1**. Nenhum outro jogador recebe.
@@ -25,15 +25,15 @@ Caneca branca com a **logo da Rede Brasilândia**, alça e interior verdes.
 
 **Frente**
 
-![Caneca com a logo do servidor, vista de frente](../../../assets/caneca-frente.jpeg)
+![Caneca com a logo do servidor, vista de frente](../../../.gitbook/assets/caneca-frente.jpeg)
 
 **Lateral**
 
-![Caneca vista de lado, com a alça verde](../../../assets/caneca-lateral.jpeg)
+![Caneca vista de lado, com a alça verde](../../../.gitbook/assets/caneca-lateral.jpeg)
 
 **Vista de cima**
 
-![Caneca vista de cima, com o interior verde](../../../assets/caneca-cima.jpeg)
+![Caneca vista de cima, com o interior verde](../../../.gitbook/assets/caneca-cima.jpeg)
 
 ***
 
