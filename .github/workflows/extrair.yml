@@ -1,0 +1,18 @@
+name: Extrair wiki
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  extrair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          unzip -q wiki-brasilandia-main.zip
+          cp -r wiki-brasilandia-main/. .
+          rm -rf wiki-brasilandia-main wiki-brasilandia-main.zip
+          git config user.name "wiki-bot"
+          git config user.email "wiki-bot@users.noreply.github.com"
+          git add -A
+          git commit -m "Extrair wiki"
+          git push
