@@ -2,10 +2,10 @@
 
 * [🏠 | Início](README.md)
   * [🎮 | Como Entrar](or-inicio/or-como-entrar.md)
-  * [🚀 | Primeiros Passos](or-inicio/or-primeiros-passos/README.md)
-    * [🏡 | Proteção de Terrenos](or-inicio/or-primeiros-passos/or-protecao-de-terrenos.md)
   * [💬 | Contato e Tickets](or-inicio/or-contato-e-tickets.md)
   * [📜 | Regras e Punições](or-inicio/or-regras-e-punicoes.md)
+  * [🚀 | Primeiros Passos](or-inicio/or-primeiros-passos/README.md)
+    * [🏡 | Proteção de Terrenos](or-inicio/or-primeiros-passos/or-protecao-de-terrenos.md)
   * [⚔️ | Survival](or-inicio/or-survival/README.md)
     * [🪙 | BrasilCoins e Cash](or-inicio/or-survival/or-brasilcoins-e-cash/README.md)
       * [💼 | Trabalhos](or-inicio/or-survival/or-brasilcoins-e-cash/or-trabalhos.md)
